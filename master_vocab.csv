@@ -1,0 +1,161 @@
+Category,English,Spanish,Italian,German
+Beginner,to be,ser,essere,sein
+Beginner,to have,tener,avere,haben
+Beginner,to go,ir,andare,gehen
+Beginner,to eat,comer,mangiare,essen
+Beginner,to speak,hablar,parlare,sprechen
+Beginner,to live,vivir,vivere,leben
+Beginner,to see,ver,vedere,sehen
+Beginner,to hear,oír,sentire,hören
+Beginner,to do,hacer,fare,machen
+Beginner,to make,fabricar,fare,machen
+Beginner,to want,querer,volere,wollen
+Beginner,to need,necesitar,avere bisogno di,brauchen
+Beginner,to come,venir,venire,kommen
+Beginner,to give,dar,dare,geben
+Beginner,to take,tomar,prendere,nehmen
+Beginner,to know,saber,sapere,wissen
+Beginner,to think,pensar,pensare,denken
+Beginner,to work,trabajar,lavorare,arbeiten
+Beginner,to write,escribir,scrivere,schreiben
+Beginner,to read,leer,leggere,lesen
+Travel,airport,aeropuerto,aeroporto,Flughafen
+Travel,train,trén,treno,Zug
+Travel,plane,avión,aereo,Flugzeug
+Travel,hotel,hotel,albergo,Hotel
+Travel,ticket,billete,biglietto,Fahrkarte
+Travel,bus,autobús,autobus,Bus
+Travel,station,estación,stazione,Bahnhof
+Travel,passport,pasaporte,passaporto,Reisepass
+Travel,luggage,equipaje,bagaglio,Gepäck
+Travel,map,mapa,mappa,Karte
+Travel,street,calle,strada,Straße
+Travel,city,ciudad,città,Stadt
+Travel,country,país,paese,Land
+Travel,restaurant,restaurante,ristorante,Restaurant
+Travel,bank,banco,banca,Bank
+Travel,police,policía,polizia,Polizei
+Travel,taxi,taxi,taxi,Taxi
+Travel,help,ayuda,aiuto,Hilfe
+Travel,direction,dirección,direzione,Richtung
+Travel,travel,viaje,viaggio,Reise
+Food & Dining,bread,pan,pane,Brot
+Food & Dining,water,agua,acqua,Wasser
+Food & Dining,wine,vino,vino,Wein
+Food & Dining,beer,cerveza,birra,Bier
+Food & Dining,coffee,café,caffè,Kaffee
+Food & Dining,milk,leche,latte,Milch
+Food & Dining,meat,carne,carne,Fleisch
+Food & Dining,fish,pescado,pesce,Fisch
+Food & Dining,apple,manzana,mela,Apfel
+Food & Dining,cheese,queso,formaggio,Käse
+Food & Dining,egg,huevo,uovo,Ei
+Food & Dining,fruit,fruta,frutta,Obst
+Food & Dining,vegetable,verdura,verdura,Gemüse
+Food & Dining,sugar,azúcar,zucchero,Zucker
+Food & Dining,salt,sal,sale,Salz
+Food & Dining,plate,plato,piastra,Teller
+Food & Dining,spoon,cuchara,cucchiaio,Löffel
+Food & Dining,fork,tenedor,forchetta,Gabel
+Food & Dining,knife,cuchillo,coltello,Messer
+Food & Dining,restaurant,restaurante,ristorante,Restaurant
+People & Family,family,familia,famiglia,Familie
+People & Family,mother,madre,madre,Mutter
+People & Family,father,padre,padre,Vater
+People & Family,brother,hermano,fratello,Bruder
+People & Family,sister,hermana,sorella,Schwester
+People & Family,son,hijo,figlio,Sohn
+People & Family,daughter,hija,figlia,Tochter
+People & Family,friend,amigo,amico,Freund
+People & Family,teacher,profesor,insegnante,Lehrer
+People & Family,student,estudiante,studente,Student
+People & Family,child,niño,bambino,Kind
+People & Family,man,hombre,uomo,Mann
+People & Family,woman,mujer,donna,Frau
+People & Family,husband,esposo,marito,Ehemann
+People & Family,wife,esposa,moglie,Ehefrau
+People & Family,boy,chico,ragazzo,Junge
+People & Family,girl,chica,ragazza,Mädchen
+People & Family,neighbor,vecino,vicino,Nachbar
+People & Family,doctor,médico,medico,Arzt
+People & Family,person,persona,persona,Person
+Numbers,one,uno,uno,eins
+Numbers,two,dos,due,zwei
+Numbers,three,tres,tre,drei
+Numbers,four,cuatro,quattro,vier
+Numbers,five,cinco,cinque,fünf
+Numbers,six,seis,sei,sechs
+Numbers,seven,siete,sette,sieben
+Numbers,eight,ocho,otto,acht
+Numbers,nine,nueve,nove,neun
+Numbers,ten,diez,dieci,zehn
+Numbers,eleven,once,undici,elf
+Numbers,twelve,doce,dodici,zwölf
+Numbers,thirteen,trece,tredici,dreizehn
+Numbers,fourteen,catorce,quattordici,vierzehn
+Numbers,fifteen,quince,quindici,fünfzehn
+Numbers,sixteen,dieciséis,sedici,sechzehn
+Numbers,seventeen,diecisiete,diciassette,siebzehn
+Numbers,eighteen,dieciocho,diciotto,achtzehn
+Numbers,nineteen,diecinueve,diciannove,neunzehn
+Numbers,twenty,veinte,venti,zwanzig
+Colors,red,rojo,rosso,rot
+Colors,blue,azul,blu,blau
+Colors,green,verde,verde,grün
+Colors,yellow,amarillo,giallo,gelb
+Colors,black,negro,nero,schwarz
+Colors,white,blanco,bianco,weiß
+Colors,orange,naranja,arancione,orange
+Colors,purple,morado,viola,lila
+Colors,brown,marrón,marrone,braun
+Colors,gray,gris,grigio,grau
+Colors,pink,rosa,rosa,rosa
+Colors,gold,dorado,oro,golden
+Colors,silver,plata,argento,silber
+Colors,light,claro,chiaro,hell
+Colors,dark,oscuro,scuro,dunkel
+Colors,color,colores,colore,Farbe
+Colors,rainbow,arcoíris,arcobaleno,Regenbogen
+Colors,bright,brillante,brillante,hell
+Colors,pale,pálido,pallido,blass
+Colors,shade,sombra,ombra,Schatten
+Conjunctions,and,y,e,und
+Conjunctions,but,pero,ma,aber
+Conjunctions,because,porque,perché,denn
+Conjunctions,although,aunque,anche se,obwohl
+Conjunctions,or,o,oppure,oder
+Conjunctions,if,si,se,wenn
+Conjunctions,when,cuando,quando,wenn
+Conjunctions,while,mientras,mentre,während
+Conjunctions,that,que,che,dass
+Conjunctions,so,así que,quindi,also
+Conjunctions,since,ya que,poiché,seit
+Conjunctions,after,después de,dopo,nachdem
+Conjunctions,before,antes de,prima di,bevor
+Conjunctions,though,aunque,benché,obwohl
+Conjunctions,unless,a menos que,a meno che,es sei denn
+Conjunctions,as,como,come,wie
+Conjunctions,where,donde,dove,wo
+Conjunctions,until,hasta,fino a,bis
+Conjunctions,however,sin embargo,tuttavia,jedoch
+Conjunctions,therefore,por lo tanto,pertanto,deshalb
+Adverbs,here,aquí,qui,hier
+Adverbs,there,allí,là,dort
+Adverbs,now,ahora,adesso,jetzt
+Adverbs,today,hoy,oggi,heute
+Adverbs,yesterday,ayer,ieri,gestern
+Adverbs,tomorrow,mañana,domani,morgen
+Adverbs,always,siempre,sempre,immer
+Adverbs,never,nunca,mai,nie
+Adverbs,often,a menudo,spesso,oft
+Adverbs,sometimes,a veces,qualche volta,manchmal
+Adverbs,soon,pronto,presto,bald
+Adverbs,late,tarde,tardi,spät
+Adverbs,early,temprano,presto,früh
+Adverbs,already,ya,già,schon
+Adverbs,still,todavía,ancora,noch
+Adverbs,quickly,rápidamente,velocemente,schnell
+Adverbs,slowly,despacio,lentamente,langsam
+Adverbs,well,bien,bene,gut
+Adverbs,badly,mal,male,schlecht
+Adverbs,together,juntos,insieme,zusammen

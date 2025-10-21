@@ -1,0 +1,685 @@
+{
+  "language": "Italian",
+  "categories": [
+    {
+      "name": "Beginner",
+      "words": [
+        {
+          "foreign": "essere",
+          "english": "to be"
+        },
+        {
+          "foreign": "avere",
+          "english": "to have"
+        },
+        {
+          "foreign": "andare",
+          "english": "to go"
+        },
+        {
+          "foreign": "mangiare",
+          "english": "to eat"
+        },
+        {
+          "foreign": "parlare",
+          "english": "to speak"
+        },
+        {
+          "foreign": "vivere",
+          "english": "to live"
+        },
+        {
+          "foreign": "vedere",
+          "english": "to see"
+        },
+        {
+          "foreign": "sentire",
+          "english": "to hear"
+        },
+        {
+          "foreign": "fare",
+          "english": "to do"
+        },
+        {
+          "foreign": "fare",
+          "english": "to make"
+        },
+        {
+          "foreign": "volere",
+          "english": "to want"
+        },
+        {
+          "foreign": "avere bisogno di",
+          "english": "to need"
+        },
+        {
+          "foreign": "venire",
+          "english": "to come"
+        },
+        {
+          "foreign": "dare",
+          "english": "to give"
+        },
+        {
+          "foreign": "prendere",
+          "english": "to take"
+        },
+        {
+          "foreign": "sapere",
+          "english": "to know"
+        },
+        {
+          "foreign": "pensare",
+          "english": "to think"
+        },
+        {
+          "foreign": "lavorare",
+          "english": "to work"
+        },
+        {
+          "foreign": "scrivere",
+          "english": "to write"
+        },
+        {
+          "foreign": "leggere",
+          "english": "to read"
+        }
+      ]
+    },
+    {
+      "name": "Travel",
+      "words": [
+        {
+          "foreign": "aeroporto",
+          "english": "airport"
+        },
+        {
+          "foreign": "treno",
+          "english": "train"
+        },
+        {
+          "foreign": "aereo",
+          "english": "plane"
+        },
+        {
+          "foreign": "albergo",
+          "english": "hotel"
+        },
+        {
+          "foreign": "biglietto",
+          "english": "ticket"
+        },
+        {
+          "foreign": "autobus",
+          "english": "bus"
+        },
+        {
+          "foreign": "stazione",
+          "english": "station"
+        },
+        {
+          "foreign": "passaporto",
+          "english": "passport"
+        },
+        {
+          "foreign": "bagaglio",
+          "english": "luggage"
+        },
+        {
+          "foreign": "mappa",
+          "english": "map"
+        },
+        {
+          "foreign": "strada",
+          "english": "street"
+        },
+        {
+          "foreign": "città",
+          "english": "city"
+        },
+        {
+          "foreign": "paese",
+          "english": "country"
+        },
+        {
+          "foreign": "ristorante",
+          "english": "restaurant"
+        },
+        {
+          "foreign": "banca",
+          "english": "bank"
+        },
+        {
+          "foreign": "polizia",
+          "english": "police"
+        },
+        {
+          "foreign": "taxi",
+          "english": "taxi"
+        },
+        {
+          "foreign": "aiuto",
+          "english": "help"
+        },
+        {
+          "foreign": "direzione",
+          "english": "direction"
+        },
+        {
+          "foreign": "viaggio",
+          "english": "travel"
+        }
+      ]
+    },
+    {
+      "name": "Food & Dining",
+      "words": [
+        {
+          "foreign": "pane",
+          "english": "bread"
+        },
+        {
+          "foreign": "acqua",
+          "english": "water"
+        },
+        {
+          "foreign": "vino",
+          "english": "wine"
+        },
+        {
+          "foreign": "birra",
+          "english": "beer"
+        },
+        {
+          "foreign": "caffè",
+          "english": "coffee"
+        },
+        {
+          "foreign": "latte",
+          "english": "milk"
+        },
+        {
+          "foreign": "carne",
+          "english": "meat"
+        },
+        {
+          "foreign": "pesce",
+          "english": "fish"
+        },
+        {
+          "foreign": "mela",
+          "english": "apple"
+        },
+        {
+          "foreign": "formaggio",
+          "english": "cheese"
+        },
+        {
+          "foreign": "uovo",
+          "english": "egg"
+        },
+        {
+          "foreign": "frutta",
+          "english": "fruit"
+        },
+        {
+          "foreign": "verdura",
+          "english": "vegetable"
+        },
+        {
+          "foreign": "zucchero",
+          "english": "sugar"
+        },
+        {
+          "foreign": "sale",
+          "english": "salt"
+        },
+        {
+          "foreign": "piastra",
+          "english": "plate"
+        },
+        {
+          "foreign": "cucchiaio",
+          "english": "spoon"
+        },
+        {
+          "foreign": "forchetta",
+          "english": "fork"
+        },
+        {
+          "foreign": "coltello",
+          "english": "knife"
+        },
+        {
+          "foreign": "ristorante",
+          "english": "restaurant"
+        }
+      ]
+    },
+    {
+      "name": "People & Family",
+      "words": [
+        {
+          "foreign": "famiglia",
+          "english": "family"
+        },
+        {
+          "foreign": "madre",
+          "english": "mother"
+        },
+        {
+          "foreign": "padre",
+          "english": "father"
+        },
+        {
+          "foreign": "fratello",
+          "english": "brother"
+        },
+        {
+          "foreign": "sorella",
+          "english": "sister"
+        },
+        {
+          "foreign": "figlio",
+          "english": "son"
+        },
+        {
+          "foreign": "figlia",
+          "english": "daughter"
+        },
+        {
+          "foreign": "amico",
+          "english": "friend"
+        },
+        {
+          "foreign": "insegnante",
+          "english": "teacher"
+        },
+        {
+          "foreign": "studente",
+          "english": "student"
+        },
+        {
+          "foreign": "bambino",
+          "english": "child"
+        },
+        {
+          "foreign": "uomo",
+          "english": "man"
+        },
+        {
+          "foreign": "donna",
+          "english": "woman"
+        },
+        {
+          "foreign": "marito",
+          "english": "husband"
+        },
+        {
+          "foreign": "moglie",
+          "english": "wife"
+        },
+        {
+          "foreign": "ragazzo",
+          "english": "boy"
+        },
+        {
+          "foreign": "ragazza",
+          "english": "girl"
+        },
+        {
+          "foreign": "vicino",
+          "english": "neighbor"
+        },
+        {
+          "foreign": "medico",
+          "english": "doctor"
+        },
+        {
+          "foreign": "persona",
+          "english": "person"
+        }
+      ]
+    },
+    {
+      "name": "Numbers",
+      "words": [
+        {
+          "foreign": "uno",
+          "english": "one"
+        },
+        {
+          "foreign": "due",
+          "english": "two"
+        },
+        {
+          "foreign": "tre",
+          "english": "three"
+        },
+        {
+          "foreign": "quattro",
+          "english": "four"
+        },
+        {
+          "foreign": "cinque",
+          "english": "five"
+        },
+        {
+          "foreign": "sei",
+          "english": "six"
+        },
+        {
+          "foreign": "sette",
+          "english": "seven"
+        },
+        {
+          "foreign": "otto",
+          "english": "eight"
+        },
+        {
+          "foreign": "nove",
+          "english": "nine"
+        },
+        {
+          "foreign": "dieci",
+          "english": "ten"
+        },
+        {
+          "foreign": "undici",
+          "english": "eleven"
+        },
+        {
+          "foreign": "dodici",
+          "english": "twelve"
+        },
+        {
+          "foreign": "tredici",
+          "english": "thirteen"
+        },
+        {
+          "foreign": "quattordici",
+          "english": "fourteen"
+        },
+        {
+          "foreign": "quindici",
+          "english": "fifteen"
+        },
+        {
+          "foreign": "sedici",
+          "english": "sixteen"
+        },
+        {
+          "foreign": "diciassette",
+          "english": "seventeen"
+        },
+        {
+          "foreign": "diciotto",
+          "english": "eighteen"
+        },
+        {
+          "foreign": "diciannove",
+          "english": "nineteen"
+        },
+        {
+          "foreign": "venti",
+          "english": "twenty"
+        }
+      ]
+    },
+    {
+      "name": "Colors",
+      "words": [
+        {
+          "foreign": "rosso",
+          "english": "red"
+        },
+        {
+          "foreign": "blu",
+          "english": "blue"
+        },
+        {
+          "foreign": "verde",
+          "english": "green"
+        },
+        {
+          "foreign": "giallo",
+          "english": "yellow"
+        },
+        {
+          "foreign": "nero",
+          "english": "black"
+        },
+        {
+          "foreign": "bianco",
+          "english": "white"
+        },
+        {
+          "foreign": "arancione",
+          "english": "orange"
+        },
+        {
+          "foreign": "viola",
+          "english": "purple"
+        },
+        {
+          "foreign": "marrone",
+          "english": "brown"
+        },
+        {
+          "foreign": "grigio",
+          "english": "gray"
+        },
+        {
+          "foreign": "rosa",
+          "english": "pink"
+        },
+        {
+          "foreign": "oro",
+          "english": "gold"
+        },
+        {
+          "foreign": "argento",
+          "english": "silver"
+        },
+        {
+          "foreign": "chiaro",
+          "english": "light"
+        },
+        {
+          "foreign": "scuro",
+          "english": "dark"
+        },
+        {
+          "foreign": "colore",
+          "english": "color"
+        },
+        {
+          "foreign": "arcobaleno",
+          "english": "rainbow"
+        },
+        {
+          "foreign": "brillante",
+          "english": "bright"
+        },
+        {
+          "foreign": "pallido",
+          "english": "pale"
+        },
+        {
+          "foreign": "ombra",
+          "english": "shade"
+        }
+      ]
+    },
+    {
+      "name": "Conjunctions",
+      "words": [
+        {
+          "foreign": "e",
+          "english": "and"
+        },
+        {
+          "foreign": "ma",
+          "english": "but"
+        },
+        {
+          "foreign": "perché",
+          "english": "because"
+        },
+        {
+          "foreign": "anche se",
+          "english": "although"
+        },
+        {
+          "foreign": "oppure",
+          "english": "or"
+        },
+        {
+          "foreign": "se",
+          "english": "if"
+        },
+        {
+          "foreign": "quando",
+          "english": "when"
+        },
+        {
+          "foreign": "mentre",
+          "english": "while"
+        },
+        {
+          "foreign": "che",
+          "english": "that"
+        },
+        {
+          "foreign": "quindi",
+          "english": "so"
+        },
+        {
+          "foreign": "poiché",
+          "english": "since"
+        },
+        {
+          "foreign": "dopo",
+          "english": "after"
+        },
+        {
+          "foreign": "prima di",
+          "english": "before"
+        },
+        {
+          "foreign": "benché",
+          "english": "though"
+        },
+        {
+          "foreign": "a meno che",
+          "english": "unless"
+        },
+        {
+          "foreign": "come",
+          "english": "as"
+        },
+        {
+          "foreign": "dove",
+          "english": "where"
+        },
+        {
+          "foreign": "fino a",
+          "english": "until"
+        },
+        {
+          "foreign": "tuttavia",
+          "english": "however"
+        },
+        {
+          "foreign": "pertanto",
+          "english": "therefore"
+        }
+      ]
+    },
+    {
+      "name": "Adverbs",
+      "words": [
+        {
+          "foreign": "qui",
+          "english": "here"
+        },
+        {
+          "foreign": "là",
+          "english": "there"
+        },
+        {
+          "foreign": "adesso",
+          "english": "now"
+        },
+        {
+          "foreign": "oggi",
+          "english": "today"
+        },
+        {
+          "foreign": "ieri",
+          "english": "yesterday"
+        },
+        {
+          "foreign": "domani",
+          "english": "tomorrow"
+        },
+        {
+          "foreign": "sempre",
+          "english": "always"
+        },
+        {
+          "foreign": "mai",
+          "english": "never"
+        },
+        {
+          "foreign": "spesso",
+          "english": "often"
+        },
+        {
+          "foreign": "qualche volta",
+          "english": "sometimes"
+        },
+        {
+          "foreign": "presto",
+          "english": "soon"
+        },
+        {
+          "foreign": "tardi",
+          "english": "late"
+        },
+        {
+          "foreign": "presto",
+          "english": "early"
+        },
+        {
+          "foreign": "già",
+          "english": "already"
+        },
+        {
+          "foreign": "ancora",
+          "english": "still"
+        },
+        {
+          "foreign": "velocemente",
+          "english": "quickly"
+        },
+        {
+          "foreign": "lentamente",
+          "english": "slowly"
+        },
+        {
+          "foreign": "bene",
+          "english": "well"
+        },
+        {
+          "foreign": "male",
+          "english": "badly"
+        },
+        {
+          "foreign": "insieme",
+          "english": "together"
+        }
+      ]
+    }
+  ]
+}

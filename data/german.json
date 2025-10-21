@@ -1,0 +1,685 @@
+{
+  "language": "German",
+  "categories": [
+    {
+      "name": "Beginner",
+      "words": [
+        {
+          "foreign": "sein",
+          "english": "to be"
+        },
+        {
+          "foreign": "haben",
+          "english": "to have"
+        },
+        {
+          "foreign": "gehen",
+          "english": "to go"
+        },
+        {
+          "foreign": "essen",
+          "english": "to eat"
+        },
+        {
+          "foreign": "sprechen",
+          "english": "to speak"
+        },
+        {
+          "foreign": "leben",
+          "english": "to live"
+        },
+        {
+          "foreign": "sehen",
+          "english": "to see"
+        },
+        {
+          "foreign": "hören",
+          "english": "to hear"
+        },
+        {
+          "foreign": "machen",
+          "english": "to do"
+        },
+        {
+          "foreign": "machen",
+          "english": "to make"
+        },
+        {
+          "foreign": "wollen",
+          "english": "to want"
+        },
+        {
+          "foreign": "brauchen",
+          "english": "to need"
+        },
+        {
+          "foreign": "kommen",
+          "english": "to come"
+        },
+        {
+          "foreign": "geben",
+          "english": "to give"
+        },
+        {
+          "foreign": "nehmen",
+          "english": "to take"
+        },
+        {
+          "foreign": "wissen",
+          "english": "to know"
+        },
+        {
+          "foreign": "denken",
+          "english": "to think"
+        },
+        {
+          "foreign": "arbeiten",
+          "english": "to work"
+        },
+        {
+          "foreign": "schreiben",
+          "english": "to write"
+        },
+        {
+          "foreign": "lesen",
+          "english": "to read"
+        }
+      ]
+    },
+    {
+      "name": "Travel",
+      "words": [
+        {
+          "foreign": "Flughafen",
+          "english": "airport"
+        },
+        {
+          "foreign": "Zug",
+          "english": "train"
+        },
+        {
+          "foreign": "Flugzeug",
+          "english": "plane"
+        },
+        {
+          "foreign": "Hotel",
+          "english": "hotel"
+        },
+        {
+          "foreign": "Fahrkarte",
+          "english": "ticket"
+        },
+        {
+          "foreign": "Bus",
+          "english": "bus"
+        },
+        {
+          "foreign": "Bahnhof",
+          "english": "station"
+        },
+        {
+          "foreign": "Reisepass",
+          "english": "passport"
+        },
+        {
+          "foreign": "Gepäck",
+          "english": "luggage"
+        },
+        {
+          "foreign": "Karte",
+          "english": "map"
+        },
+        {
+          "foreign": "Straße",
+          "english": "street"
+        },
+        {
+          "foreign": "Stadt",
+          "english": "city"
+        },
+        {
+          "foreign": "Land",
+          "english": "country"
+        },
+        {
+          "foreign": "Restaurant",
+          "english": "restaurant"
+        },
+        {
+          "foreign": "Bank",
+          "english": "bank"
+        },
+        {
+          "foreign": "Polizei",
+          "english": "police"
+        },
+        {
+          "foreign": "Taxi",
+          "english": "taxi"
+        },
+        {
+          "foreign": "Hilfe",
+          "english": "help"
+        },
+        {
+          "foreign": "Richtung",
+          "english": "direction"
+        },
+        {
+          "foreign": "Reise",
+          "english": "travel"
+        }
+      ]
+    },
+    {
+      "name": "Food & Dining",
+      "words": [
+        {
+          "foreign": "Brot",
+          "english": "bread"
+        },
+        {
+          "foreign": "Wasser",
+          "english": "water"
+        },
+        {
+          "foreign": "Wein",
+          "english": "wine"
+        },
+        {
+          "foreign": "Bier",
+          "english": "beer"
+        },
+        {
+          "foreign": "Kaffee",
+          "english": "coffee"
+        },
+        {
+          "foreign": "Milch",
+          "english": "milk"
+        },
+        {
+          "foreign": "Fleisch",
+          "english": "meat"
+        },
+        {
+          "foreign": "Fisch",
+          "english": "fish"
+        },
+        {
+          "foreign": "Apfel",
+          "english": "apple"
+        },
+        {
+          "foreign": "Käse",
+          "english": "cheese"
+        },
+        {
+          "foreign": "Ei",
+          "english": "egg"
+        },
+        {
+          "foreign": "Obst",
+          "english": "fruit"
+        },
+        {
+          "foreign": "Gemüse",
+          "english": "vegetable"
+        },
+        {
+          "foreign": "Zucker",
+          "english": "sugar"
+        },
+        {
+          "foreign": "Salz",
+          "english": "salt"
+        },
+        {
+          "foreign": "Teller",
+          "english": "plate"
+        },
+        {
+          "foreign": "Löffel",
+          "english": "spoon"
+        },
+        {
+          "foreign": "Gabel",
+          "english": "fork"
+        },
+        {
+          "foreign": "Messer",
+          "english": "knife"
+        },
+        {
+          "foreign": "Restaurant",
+          "english": "restaurant"
+        }
+      ]
+    },
+    {
+      "name": "People & Family",
+      "words": [
+        {
+          "foreign": "Familie",
+          "english": "family"
+        },
+        {
+          "foreign": "Mutter",
+          "english": "mother"
+        },
+        {
+          "foreign": "Vater",
+          "english": "father"
+        },
+        {
+          "foreign": "Bruder",
+          "english": "brother"
+        },
+        {
+          "foreign": "Schwester",
+          "english": "sister"
+        },
+        {
+          "foreign": "Sohn",
+          "english": "son"
+        },
+        {
+          "foreign": "Tochter",
+          "english": "daughter"
+        },
+        {
+          "foreign": "Freund",
+          "english": "friend"
+        },
+        {
+          "foreign": "Lehrer",
+          "english": "teacher"
+        },
+        {
+          "foreign": "Student",
+          "english": "student"
+        },
+        {
+          "foreign": "Kind",
+          "english": "child"
+        },
+        {
+          "foreign": "Mann",
+          "english": "man"
+        },
+        {
+          "foreign": "Frau",
+          "english": "woman"
+        },
+        {
+          "foreign": "Ehemann",
+          "english": "husband"
+        },
+        {
+          "foreign": "Ehefrau",
+          "english": "wife"
+        },
+        {
+          "foreign": "Junge",
+          "english": "boy"
+        },
+        {
+          "foreign": "Mädchen",
+          "english": "girl"
+        },
+        {
+          "foreign": "Nachbar",
+          "english": "neighbor"
+        },
+        {
+          "foreign": "Arzt",
+          "english": "doctor"
+        },
+        {
+          "foreign": "Person",
+          "english": "person"
+        }
+      ]
+    },
+    {
+      "name": "Numbers",
+      "words": [
+        {
+          "foreign": "eins",
+          "english": "one"
+        },
+        {
+          "foreign": "zwei",
+          "english": "two"
+        },
+        {
+          "foreign": "drei",
+          "english": "three"
+        },
+        {
+          "foreign": "vier",
+          "english": "four"
+        },
+        {
+          "foreign": "fünf",
+          "english": "five"
+        },
+        {
+          "foreign": "sechs",
+          "english": "six"
+        },
+        {
+          "foreign": "sieben",
+          "english": "seven"
+        },
+        {
+          "foreign": "acht",
+          "english": "eight"
+        },
+        {
+          "foreign": "neun",
+          "english": "nine"
+        },
+        {
+          "foreign": "zehn",
+          "english": "ten"
+        },
+        {
+          "foreign": "elf",
+          "english": "eleven"
+        },
+        {
+          "foreign": "zwölf",
+          "english": "twelve"
+        },
+        {
+          "foreign": "dreizehn",
+          "english": "thirteen"
+        },
+        {
+          "foreign": "vierzehn",
+          "english": "fourteen"
+        },
+        {
+          "foreign": "fünfzehn",
+          "english": "fifteen"
+        },
+        {
+          "foreign": "sechzehn",
+          "english": "sixteen"
+        },
+        {
+          "foreign": "siebzehn",
+          "english": "seventeen"
+        },
+        {
+          "foreign": "achtzehn",
+          "english": "eighteen"
+        },
+        {
+          "foreign": "neunzehn",
+          "english": "nineteen"
+        },
+        {
+          "foreign": "zwanzig",
+          "english": "twenty"
+        }
+      ]
+    },
+    {
+      "name": "Colors",
+      "words": [
+        {
+          "foreign": "rot",
+          "english": "red"
+        },
+        {
+          "foreign": "blau",
+          "english": "blue"
+        },
+        {
+          "foreign": "grün",
+          "english": "green"
+        },
+        {
+          "foreign": "gelb",
+          "english": "yellow"
+        },
+        {
+          "foreign": "schwarz",
+          "english": "black"
+        },
+        {
+          "foreign": "weiß",
+          "english": "white"
+        },
+        {
+          "foreign": "orange",
+          "english": "orange"
+        },
+        {
+          "foreign": "lila",
+          "english": "purple"
+        },
+        {
+          "foreign": "braun",
+          "english": "brown"
+        },
+        {
+          "foreign": "grau",
+          "english": "gray"
+        },
+        {
+          "foreign": "rosa",
+          "english": "pink"
+        },
+        {
+          "foreign": "golden",
+          "english": "gold"
+        },
+        {
+          "foreign": "silber",
+          "english": "silver"
+        },
+        {
+          "foreign": "hell",
+          "english": "light"
+        },
+        {
+          "foreign": "dunkel",
+          "english": "dark"
+        },
+        {
+          "foreign": "Farbe",
+          "english": "color"
+        },
+        {
+          "foreign": "Regenbogen",
+          "english": "rainbow"
+        },
+        {
+          "foreign": "hell",
+          "english": "bright"
+        },
+        {
+          "foreign": "blass",
+          "english": "pale"
+        },
+        {
+          "foreign": "Schatten",
+          "english": "shade"
+        }
+      ]
+    },
+    {
+      "name": "Conjunctions",
+      "words": [
+        {
+          "foreign": "und",
+          "english": "and"
+        },
+        {
+          "foreign": "aber",
+          "english": "but"
+        },
+        {
+          "foreign": "denn",
+          "english": "because"
+        },
+        {
+          "foreign": "obwohl",
+          "english": "although"
+        },
+        {
+          "foreign": "oder",
+          "english": "or"
+        },
+        {
+          "foreign": "wenn",
+          "english": "if"
+        },
+        {
+          "foreign": "wenn",
+          "english": "when"
+        },
+        {
+          "foreign": "während",
+          "english": "while"
+        },
+        {
+          "foreign": "dass",
+          "english": "that"
+        },
+        {
+          "foreign": "also",
+          "english": "so"
+        },
+        {
+          "foreign": "seit",
+          "english": "since"
+        },
+        {
+          "foreign": "nachdem",
+          "english": "after"
+        },
+        {
+          "foreign": "bevor",
+          "english": "before"
+        },
+        {
+          "foreign": "obwohl",
+          "english": "though"
+        },
+        {
+          "foreign": "es sei denn",
+          "english": "unless"
+        },
+        {
+          "foreign": "wie",
+          "english": "as"
+        },
+        {
+          "foreign": "wo",
+          "english": "where"
+        },
+        {
+          "foreign": "bis",
+          "english": "until"
+        },
+        {
+          "foreign": "jedoch",
+          "english": "however"
+        },
+        {
+          "foreign": "deshalb",
+          "english": "therefore"
+        }
+      ]
+    },
+    {
+      "name": "Adverbs",
+      "words": [
+        {
+          "foreign": "hier",
+          "english": "here"
+        },
+        {
+          "foreign": "dort",
+          "english": "there"
+        },
+        {
+          "foreign": "jetzt",
+          "english": "now"
+        },
+        {
+          "foreign": "heute",
+          "english": "today"
+        },
+        {
+          "foreign": "gestern",
+          "english": "yesterday"
+        },
+        {
+          "foreign": "morgen",
+          "english": "tomorrow"
+        },
+        {
+          "foreign": "immer",
+          "english": "always"
+        },
+        {
+          "foreign": "nie",
+          "english": "never"
+        },
+        {
+          "foreign": "oft",
+          "english": "often"
+        },
+        {
+          "foreign": "manchmal",
+          "english": "sometimes"
+        },
+        {
+          "foreign": "bald",
+          "english": "soon"
+        },
+        {
+          "foreign": "spät",
+          "english": "late"
+        },
+        {
+          "foreign": "früh",
+          "english": "early"
+        },
+        {
+          "foreign": "schon",
+          "english": "already"
+        },
+        {
+          "foreign": "noch",
+          "english": "still"
+        },
+        {
+          "foreign": "schnell",
+          "english": "quickly"
+        },
+        {
+          "foreign": "langsam",
+          "english": "slowly"
+        },
+        {
+          "foreign": "gut",
+          "english": "well"
+        },
+        {
+          "foreign": "schlecht",
+          "english": "badly"
+        },
+        {
+          "foreign": "zusammen",
+          "english": "together"
+        }
+      ]
+    }
+  ]
+}

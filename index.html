@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Language Flashcards</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Minimal inline CSS for Phase 1–2. You can move this to styles.css later. -->
+ <link rel="stylesheet" href="./styles.css">
+ <link rel="manifest" href="./manifest.json">
+ <meta name="theme-color" content="#2563eb">
+
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <span aria-hidden="true">🌍</span>
+        <div>
+          <h1>Language Flashcards</h1>
+          <!-- <div class="sub">Minimal · Offline · No frameworks</div> -->
+        </div>
+      </div>
+      <div class="toolbar">
+        <button id="homeBtn" title="Home">Home</button>
+        <button id="settingsBtn" title="Settings">Settings</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HOME: language selection -->
+      <section id="view-home" class="view active">
+        <div class="section">
+          <h2>Select a language</h2>
+          <div class="lang-grid" id="langGrid">
+            <!-- Cards injected by script.js -->
+          </div>
+          <div class="spacer"></div>
+          <div class="muted">💾 Works offline · 📱 Mobile friendly</div>
+        </div>
+      </section>
+
+      <!-- DECK SELECT -->
+      <section id="view-deck" class="view">
+        <div class="section">
+          <div class="row">
+            <h2 id="deckTitle">Decks</h2>
+            <div class="row-actions">
+              <button id="backToLangBtn">Change Language</button>
+            </div>
+          </div>
+          <div id="deckGrid" class="deck-wrap"><!-- buttons injected --></div>
+        </div>
+      </section>
+
+      <!-- FLASHCARD (functional in Phase 3) -->
+<section id="view-flashcard" class="view">
+  <div class="section" id="flashcardSection">
+    <div class="row">
+      <h2 id="deckNameLabel">Flashcards</h2>
+      <div class="row-actions">
+        <button id="backToDeckBtn">Decks</button>
+      </div>
+    </div>
+
+    <div class="flashcard-container">
+      <div class="flashcard" id="flashcard">
+        <div class="card-side front" id="cardFront"></div>
+        <div class="card-side back" id="cardBack"></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="prevBtn">Back</button>
+      <button id="flipBtn">Flip</button>
+      <button id="nextBtn">Next</button>
+      <button id="homeFromCards">Home</button>
+    </div>
+
+    <div class="progress">
+      <span id="progressText">0 / 0</span>
+    </div>
+  </div>
+</section>
+
+
+      <!-- WORD LIST (functional in Phase 4) -->
+<section id="view-list" class="view">
+  <div class="section">
+    <div class="row">
+      <h2 id="listTitle">Word List</h2>
+      <div class="row-actions">
+        <button id="backToCardsBtn">Flashcards</button>
+        <button id="backToDecksFromList">Decks</button>
+      </div>
+    </div>
+
+    <div id="wordList" class="word-list"></div>
+  </div>
+</section>
+
+    </main>
+  </div>
+
+  <!-- SETTINGS MODAL -->
+  <div id="settingsModal" class="modal" aria-hidden="true" role="dialog" aria-label="Settings">
+    <div class="modal-card">
+      <div class="row">
+        <strong>Settings</strong>
+        <button id="closeSettings">Close</button>
+      </div>
+      <div class="row">
+        <div>
+          <div>Dark Mode</div>
+          <div class="muted">Use a dark theme across the app</div>
+        </div>
+        <input id="darkToggle" type="checkbox" class="toggle" />
+      </div>
+      <div class="row">
+        <div>
+          <div>Audio Enabled</div>
+          <div class="muted">Prep for pronunciation (used in Phase 3+)</div>
+        </div>
+        <input id="audioToggle" type="checkbox" class="toggle" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Script (external in second code block) -->
+  <script src="./script.js"></script>
+</body>
+</html>
